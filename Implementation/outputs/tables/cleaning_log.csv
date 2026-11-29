@@ -1,0 +1,9 @@
+"Step","Count"
+"Rows loaded",4370
+"Invalid dates removed",0
+"Duplicate rows removed",30
+"Negative quantities removed",0
+"Missing quantity values imputed",60
+"Outliers capped",8
+"Rows after cleaning",4340
+"Product-days with no record",44

@@ -1,0 +1,5 @@
+"Model","Specification"
+"MA","3-month moving average"
+"ES","ETS ETS(M,A,M)"
+"ARIMA","ARIMA(0,1,1)(0,1,0)[12]"
+"SNaive","Seasonal naive (benchmark)"

@@ -1,0 +1,5 @@
+"Product","Best_Model","Last_12M_Sales","Next_12M_Forecast","Expected_Growth_Percent","Next_3M_Forecast","Safety_Buffer_3M","Peak_Month","Recommended_3M_Stock_Budget"
+"Beverages","ARIMA",1352171,1551031,14.7,397419,12224,"May 2025",409643
+"Household","ARIMA",1403166,1532838,9.2,376020,11601,"Oct 2025",387621
+"Snacks","ES",1430226,1703759,19.1,417719,10065,"Oct 2025",427784
+"Staples","ARIMA",2685472,2957964,10.1,713173,25418,"Nov 2025",738591
